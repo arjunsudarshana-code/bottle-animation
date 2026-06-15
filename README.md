@@ -1,16 +1,38 @@
-# React + Vite
+# 🍾 Immersive 3D Bottle Animation Showcase
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A high-performance, interactive 3D web experience built to showcase premium product design with cinematic lighting, dynamic textures, and liquid simulations. Fully responsive across all devices from desktop to mobile.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+See the project live in action: **[https://bottle-animation-omega.vercel.app](https://bottle-animation-omega.vercel.app)**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
+* **Interactive 3D Product View:** Fully interactive 3D bottle model with realistic reflections and materials.
+* **Dynamic Texture & Flavor Switching:** Smooth asset swapping for different product flavors (Strawberry, Grape, Ginger, etc.).
+* **Cinematic Lighting & Micro-interactions:** Advanced WebGL lighting arrays tailored for luxury packaging presentation.
+* **Fully Responsive UI/UX:** Dual-optimized design featuring dedicated layouts for Desktop and Mobile viewpoints.
+* **Scroll-Driven Animations:** Premium UI elements synchronized with smooth viewport storytelling.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack & Architecture
+* **Frontend Core:** React.js + Vite (For ultra-fast building and hot-module reloading)
+* **3D Graphics:** React Three Fiber (R3F) & Three.js (WebGL framework)
+* **Animation & UI:** Tailwind CSS for high-fidelity interactive component rendering
+* **Hosting & Deployment:** Serverless edge distribution via Vercel
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 💻 Technical Implementation
+To run this project locally, clone the repository and execute the following commands:
+
+```bash
+# Install development dependencies
+npm install
+
+# Run local development server
+npm run dev
+
+# Compile and optimize production build
+npm run build
